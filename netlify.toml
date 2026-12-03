@@ -1,0 +1,7 @@
+# Optional: deploy the course site to Netlify (free tier) instead of / in addition to GitHub Pages.
+[build]
+  command = "npm run docs:build"
+  publish = "docs/.vitepress/dist"
+
+[build.environment]
+  NODE_VERSION = "24"

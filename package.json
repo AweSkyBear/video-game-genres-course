@@ -1,0 +1,17 @@
+{
+  "name": "video-game-genres-course",
+  "private": true,
+  "type": "module",
+  "description": "Video Game Genres — a free course on how game genres work, why they feel the way they do, and how to design with them (VitePress)",
+  "scripts": {
+    "docs:dev": "vitepress dev docs",
+    "docs:build": "vitepress build docs",
+    "docs:preview": "vitepress preview docs",
+    "verify:videos": "node scripts/verify-videos.mjs",
+    "verify:lessons": "node scripts/verify-lessons.mjs"
+  },
+  "devDependencies": {
+    "vitepress": "^1.6.4",
+    "vue": "^3.5.13"
+  }
+}
